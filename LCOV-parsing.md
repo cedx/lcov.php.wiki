@@ -1,4 +1,4 @@
-The `Report::fromString()` static method parses a [LCOV](http://ltp.sourceforge.net/coverage/lcov.php) coverage report provided as string, and creates a `Lcov\Report` instance giving detailed information about this coverage report:
+The `Report::fromString()` static method parses a [LCOV](http://ltp.sourceforge.net/coverage/lcov.php) coverage report provided as string, and creates a `Report` instance giving detailed information about this coverage report:
 
 ```php
 use Lcov\Report;
@@ -6,7 +6,7 @@ use Lcov\Report;
 try {
   $report = Report::fromString(file_get_contents("/path/to/lcov.info"));
   $count = count($report->sourceFiles);
-  print "The coverage report contains $count source files:";
+  print "The coverage report contains $count source files:" . PHP_EOL;
   print json_encode($report);
 }
 
