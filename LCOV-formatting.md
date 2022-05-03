@@ -1,4 +1,3 @@
-# Format coverage data to the LCOV format
 Each class provided by this library has a dedicated `__toString()` instance method returning the corresponding data formatted as [LCOV](http://ltp.sourceforge.net/coverage/lcov.php) string.
 All you have to do is to create the adequate structure using these different classes, and to export the final result:
 
