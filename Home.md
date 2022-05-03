@@ -1,4 +1,3 @@
-# LCOV Reports for PHP
 Parse and format [LCOV](http://ltp.sourceforge.net/coverage/lcov.php) coverage reports, in [PHP](https://www.php.net).
 
 ## Quick start
