@@ -11,7 +11,7 @@ composer require cedx/lcov
 For detailed instructions, see the [installation guide](Installation).
 
 ## Usage
-This library provides a set of classes representing a [LCOV](http://ltp.sourceforge.net/coverage/lcov.php) coverage report and its data. The `Lcov\Report` class, the main one, provides the parsing and formatting features.
+This library provides a set of classes representing a [LCOV](http://ltp.sourceforge.net/coverage/lcov.php) coverage report and its data. The `Report` class, the main one, provides the parsing and formatting features.
 
 - [Parse coverage data from a LCOV file](LCOV-parsing)
 - [Format coverage data to the LCOV format](LCOV-formatting)
