@@ -10,12 +10,12 @@ try {
   print json_encode($report);
 }
 
-catch (UnexpectedValueException $e) {
+catch (InvalidArgumentException $e) {
   print $e->getMessage();
 }
 ```
 
-> An `UnexpectedValueException` is thrown if any error occurred while parsing the coverage report.
+> An `InvalidArgumentException` is thrown if any error occurred while parsing the coverage report.
 
 Converting the `Report` instance to [JSON](https://www.json.org) format will return a map like this:
 
