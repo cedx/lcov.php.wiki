@@ -1,20 +1,21 @@
-The `Report::parse()` static method parses a [LCOV](http://ltp.sourceforge.net/coverage/lcov.php) coverage report provided as string, and creates a `Report` instance giving detailed information about this coverage report:
+The `Report::parse()` static method parses a [LCOV](https://github.com/linux-test-project/lcov) coverage report provided as string,
+and creates a `Report` instance giving detailed information about this coverage report:
 
 ```php
-use Lcov\Report;
+use lcov\Report;
 
 try {
-  $report = Report::parse(file_get_contents("/path/to/lcov.info"));
+  $report = Report::parse((string) file_get_contents("/path/to/lcov.info"));
   $count = count($report->sourceFiles);
   print "The coverage report contains $count source files:" . PHP_EOL;
   print json_encode($report, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 }
-
 catch (InvalidArgumentException $e) {
   print $e->getMessage();
 }
 ```
 
+> [!NOTE]
 > An `InvalidArgumentException` is thrown if any error occurred while parsing the coverage report.
 
 Converting the `Report` instance to [JSON](https://www.json.org) format will return a map like this:

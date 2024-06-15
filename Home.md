@@ -1,21 +1,17 @@
-Parse and format [LCOV](http://ltp.sourceforge.net/coverage/lcov.php) coverage reports, in [PHP](https://www.php.net).
+Parse and format [LCOV](https://github.com/linux-test-project/lcov) coverage reports, in [PHP](https://www.php.net).
 
 ## Quick start
 Install the latest version of **LCOV Reports for PHP** with [Composer](https://getcomposer.org) package manager:
 
-``` shell
+```shell
 composer require cedx/lcov
 ```
 
 For detailed instructions, see the [installation guide](Installation).
 
 ## Usage
-This library provides a set of classes representing a [LCOV](http://ltp.sourceforge.net/coverage/lcov.php) coverage report and its data. The `Report` class, the main one, provides the parsing and formatting features.
+This library provides a set of classes representing a [LCOV](https://github.com/linux-test-project/lcov) coverage report and its data.
+The `Report` class, the main one, provides the parsing and formatting features.
 
 - [Parse coverage data from a LCOV file](LCOV-parsing)
 - [Format coverage data to the LCOV format](LCOV-formatting)
-
-## See also
-- [API reference](https://docs.belin.io/lcov.php)
-- [Packagist package](https://packagist.org/packages/cedx/lcov)
-- [Code coverage](https://app.codecov.io/gh/cedx/lcov.php)

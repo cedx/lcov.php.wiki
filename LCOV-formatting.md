@@ -1,8 +1,9 @@
-Each class provided by this library has a dedicated `__toString()` instance method returning the corresponding data formatted as [LCOV](http://ltp.sourceforge.net/coverage/lcov.php) string.
+Each class provided by this library has a dedicated `__toString()` instance method returning the corresponding data
+formatted as [LCOV](https://github.com/linux-test-project/lcov) string.
 All you have to do is to create the adequate structure using these different classes, and to export the final result:
 
 ```php
-use Lcov\{FunctionCoverage, LineCoverage, LineData, Report, SourceFile};
+use lcov\{FunctionCoverage, LineCoverage, LineData, Report, SourceFile};
 
 $sourceFile = new SourceFile(
   path: "/home/cedx/lcov.php/fixture.php",
@@ -17,9 +18,9 @@ $report = new Report("Example", [$sourceFile]);
 print $report;
 ```
 
-The `Report->__toString()` method will return a [LCOV](http://ltp.sourceforge.net/coverage/lcov.php) report formatted like this:
+The `Report->__toString()` method will return a [LCOV](https://github.com/linux-test-project/lcov) report formatted like this:
 
-```
+```lcov
 TN:Example
 SF:/home/cedx/lcov.php/fixture.php
 FNF:1
@@ -31,4 +32,6 @@ LH:2
 end_of_record
 ```
 
-> See the [API reference](https://docs.belin.io/lcov.php) of this library for detailed information on the available classes.
+> [!TIP]
+> See the [source code](https://github.com/cedx/lcov.php/tree/main/src) of this library
+> for detailed information on the available classes.
