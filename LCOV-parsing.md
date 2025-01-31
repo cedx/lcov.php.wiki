@@ -16,7 +16,8 @@ catch (InvalidArgumentException $e) {
 ```
 
 > [!NOTE]
-> An `InvalidArgumentException` is thrown if any error occurred while parsing the coverage report.
+> An `InvalidArgumentException` is thrown if any error occurred while parsing the coverage report.  
+> You can also use the convenient `Report::tryParse()` method which returns `null` instead of throwing an exception.
 
 Converting the `Report` instance to [JSON](https://www.json.org) format will return a map like this:
 
