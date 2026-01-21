@@ -2,7 +2,7 @@ The `Report::parse()` static method parses a [LCOV](https://github.com/linux-tes
 and creates a `Report` instance giving detailed information about this coverage report:
 
 ```php
-use lcov\Report;
+use Belin\Lcov\Report;
 
 try {
   $report = Report::parse((string) file_get_contents("/path/to/lcov.info"));
